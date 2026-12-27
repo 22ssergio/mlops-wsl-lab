@@ -15,4 +15,5 @@ Initial sandbox built with **WSL2 (Ubuntu) + VS Code + Git + cron** to practice 
 ## Quick Start
 ```bash
 source .venv/bin/activate
+python3 app.py
 ./run_etl.sh
