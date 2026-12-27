@@ -3,4 +3,4 @@ set -euo pipefail
 
 cd "$(dirname "$0")"
 source .venv/bin/activate
-python etl.py
+python3 etl.py
