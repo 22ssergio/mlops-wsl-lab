@@ -1,0 +1,5 @@
+servicio,latencia_ms,ok
+api_auth,120,1
+api_auth,140,1
+etl_job,,0
+api_auth,95,1
