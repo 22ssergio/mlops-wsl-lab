@@ -1,5 +1,6 @@
-servicio,latencia_ms,ok
-api_auth,120,1
-api_auth,140,1
-etl_job,,0
-api_auth,95,1
+id,ok,latencia_ms
+1,1,100
+2,1,120
+3,1,135
+4,0,999
+5,1,
